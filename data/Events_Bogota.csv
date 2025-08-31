@@ -1,0 +1,308 @@
+ID_Evento,Nombre,Tipo de Evento,Categoría,Dirección,Localidad,Fecha,Costo,Audiencia,Fuente_Info,Fecha_Anuncio_Estimada
+1,Festival Centro 2025,Festival,Música,"Cll. 11 #4-14, Fundación Gilberto Alzate Avendaño",La Candelaria,2025-01-25,50000,Adultos,Página del evento,2024-11-15 00:00:00
+2,Twenty One Pilots,Concierto,Música,Calle 224,Usaquén,2025-01-16,450000,Jóvenes/Adultos,Ticketmaster,2024-09-20 00:00:00
+3,DJ Tiesto,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-01-25,380000,Adultos,TuBoleta,2024-10-10 00:00:00
+4,Cypress Hill & Alcolirycoz,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-02-06,290000,Adultos,TuBoleta,2024-11-05 00:00:00
+5,Draco Rosa,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-02-14,320000,Adultos,TuBoleta,2024-11-20 00:00:00
+6,Milo J,Concierto,Música,"Cra. 13 #36-24, Royal Center",Chapinero,2025-02-16,250000,Jóvenes,Entradas Amarillas,2024-12-01 00:00:00
+7,Andrea Bocelli,Concierto,Música,"Cra. 30 #57-60, Estadio El Campín",Teusaquillo,2025-02-21,750000,Adultos,Ticketmaster,2024-10-15 00:00:00
+8,The Black Dahlia Murder,Concierto,Música,"Av. Boyacá #64f-15, Ace Of Spades",Engativá,2025-02-24,180000,Adultos,Página del evento,2024-12-10 00:00:00
+9,Shakira - Las Mujeres Ya No Lloran Tour,Concierto,Música,"Cra. 30 #57-60, Estadio El Campín",Teusaquillo,2025-02-26,850000,Todos,Ticketmaster,2024-09-01 00:00:00
+10,"Obra ""La Noche sin Fin""",Teatro,Arte y Cultura,"Cl. 170 #67-51, Teatro Mayor Julio Mario Santo Domingo",Suba,2025-02-22,85000,Adultos,Página del teatro,2025-01-15 00:00:00
+11,Sting,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-03-02,600000,Adultos,TuBoleta,2024-11-18 00:00:00
+12,Marco Antonio Solís,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-03-07,550000,Adultos,TuBoleta,2024-12-05 00:00:00
+13,Taller de Escritura Creativa,Taller,Académico,"Cra. 24 #40-69, Parkway",Teusaquillo,2025-03-08,120000,Adultos,Redes Sociales,2025-02-01 00:00:00
+14,Dayseeker,Concierto,Música,"Av. Boyacá #64f-15, Ace Of Spades",Engativá,2025-03-11,160000,Jóvenes/Adultos,Página del evento,2025-01-10 00:00:00
+15,Garbage,Concierto,Música,"Cra. 13 #36-24, Royal Center",Chapinero,2025-03-12,310000,Adultos,Entradas Amarillas,2024-12-15 00:00:00
+16,Joaquín Sabina,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-03-12,580000,Adultos,TuBoleta,2024-11-25 00:00:00
+17,Bacilos,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-03-13,280000,Adultos,TuBoleta,2025-01-08 00:00:00
+18,Ha*Ash,Concierto,Música,"Autopista Norte #209-51, Chamorro City Hall",Usaquén,2025-03-15,340000,Jóvenes/Adultos,Entradas Amarillas,2024-12-20 00:00:00
+19,Pentagram,Concierto,Música,"Av. Boyacá #64f-15, Ace Of Spades",Engativá,2025-03-19,200000,Adultos,Página del evento,2025-01-20 00:00:00
+20,Festival Estéreo Picnic 2025,Festival,Música,Parque Simón Bolívar,Teusaquillo,2025-03-27,750000,Adultos,Página del evento,2024-10-01 00:00:00
+21,The Offspring,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-03-23,400000,Adultos,TuBoleta,2024-12-28 00:00:00
+22,Fonseca,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-04-04,380000,Todos,TuBoleta,2025-01-25 00:00:00
+23,Bogotá Wine & Food Festival,Gastronómico,Gastronomía,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-04-05,180000,Adultos,Redes Sociales,2025-02-15 00:00:00
+24,Feria Internacional del Libro (FILBo),Feria,Arte y Cultura,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-04-25,12000,Todos,Página del evento,2025-02-01 00:00:00
+25,System of a Down,Concierto,Música,"Cra. 30 #57-60, Estadio El Campín",Teusaquillo,2025-04-24,650000,Adultos,Ticketmaster,2024-11-30 00:00:00
+26,Monsters of Rock,Festival,Música,"Calle 224, Coliseo MedPlus",Usaquén,2025-04-30,550000,Adultos,Entradas Amarillas,2025-01-15 00:00:00
+27,Metallica & Guns N' Roses Filarmónico,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-05-02,220000,Adultos,TuBoleta,2025-02-10 00:00:00
+28,Maluma,Concierto,Música,"Cra. 30 #57-60, Estadio El Campín",Teusaquillo,2025-05-03,500000,Todos,Ticketmaster,2025-01-20 00:00:00
+29,Chayanne,Concierto,Música,"Calle 224, Coliseo MedPlus",Usaquén,2025-05-03,620000,Adultos,Entradas Amarillas,2025-02-05 00:00:00
+30,Reik,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-05-11,300000,Jóvenes/Adultos,TuBoleta,2025-02-20 00:00:00
+31,Baum Festival 2025,Festival,Música,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-05-17,250000,Adultos,Página del evento,2025-02-01 00:00:00
+32,"Exposición ""Abstracción Andina""",Exposición de Arte,Arte y Cultura,"Cl. 24 #6-00, MAMBO",Santa Fe,2025-05-30,Gratis,Todos,Página del museo,2025-04-15 00:00:00
+33,Concierto Filarmónica al Parque,Concierto,Música,Av. C. de Quito #53,Teusaquillo,2025-06-08,Gratis,Familiar,Alcaldía de Bogotá,2025-05-20 00:00:00
+34,Joropo al Parque 2025,Festival,Música,"Cra. 60 #57-60, Parque Simón Bolívar",Barrios Unidos,2025-06-15,Gratis,Familiar,Alcaldía de Bogotá,2025-05-01 00:00:00
+35,Ciclo de Cine Coreano,Cine,Arte y Cultura,"Cra. 3 #17-35, Cinemateca de Bogotá",Santa Fe,2025-06-21,8000,Jóvenes/Adultos,Página de la cinemateca,2025-06-01 00:00:00
+36,Louis Tomlinson,Concierto,Música,"Calle 224, Coliseo MedPlus",Usaquén,2025-06-02,400000,Jóvenes,Ticketmaster,2025-03-10 00:00:00
+37,Rock al Parque 2025,Festival,Música,"Cra. 60 #57-60, Parque Simón Bolívar",Barrios Unidos,2025-07-05,Gratis,Todos,Alcaldía de Bogotá,2025-05-15 00:00:00
+38,Concierto de Andrés Cepeda,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-07-26,420000,Adultos,TuBoleta,2025-04-15 00:00:00
+39,Festival de Verano,Festival,Deportivo,"Cra. 60 #57-60, Parque Simón Bolívar",Barrios Unidos,2025-08-09,Gratis,Familiar,Alcaldía de Bogotá,2025-07-01 00:00:00
+40,Salsa al Parque 2025,Festival,Música,"Cra. 60 #57-60, Parque Simón Bolívar",Barrios Unidos,2025-08-23,Gratis,Familiar,Alcaldía de Bogotá,2025-07-10 00:00:00
+41,Conferencia de Marketing Digital,Conferencia,Académico,"Ac. 26 #38-99, Ágora Bogotá",Teusaquillo,2025-09-04,500000,Adultos,Redes Sociales,2025-06-01 00:00:00
+42,Jazz al Parque 2025,Festival,Música,"Cll. 93 #15-51, Parque de la 93",Chapinero,2025-09-13,Gratis,Adultos,Alcaldía de Bogotá,2025-08-01 00:00:00
+43,ARTBO - Feria de Arte de Bogotá,Feria,Arte y Cultura,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-09-25,40000,Adultos,Página del evento,2025-07-15 00:00:00
+44,SOFA 2025 (Salón del Ocio y la Fantasía),Feria,Entretenimiento,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-10-09,25000,Todos,Página del evento,2025-08-01 00:00:00
+45,Noche de Museos,Cultural,Arte y Cultura,Varios Museos,Varias,2025-10-31,Gratis,Todos,Alcaldía de Bogotá,2025-10-01 00:00:00
+46,Hip Hop al Parque 2025,Festival,Música,"Cra. 60 #57-60, Parque Simón Bolívar",Barrios Unidos,2025-11-08,Gratis,Jóvenes/Adultos,Alcaldía de Bogotá,2025-09-20 00:00:00
+47,Expovinos 2025,Gastronómico,Gastronomía,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-11-20,35000,Adultos,Página del evento,2025-09-15 00:00:00
+48,Ciclovía Nocturna de Diciembre,Deportivo,Deportivo,Principales vías de la ciudad,Varias,2025-12-11,Gratis,Familiar,Alcaldía de Bogotá,2025-11-20 00:00:00
+49,Recorrido de Alumbrados Navideños,Cultural,Entretenimiento,"Cra. 60 #57-60, Parque Simón Bolívar",Barrios Unidos,2025-12-15,Gratis,Familiar,Alcaldía de Bogotá,2025-11-15 00:00:00
+50,Concierto de Fin de Año,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-12-28,280000,Adultos,TuBoleta,2025-10-15 00:00:00
+51,Mercado de las Pulgas de Usaquén,Mercado,Entretenimiento,Cra. 6a #119b-40,Usaquén,2025-01-05,Gratis,Todos,Info Local,2025-01-01 00:00:00
+52,Taller de Cerámica,Taller,Arte y Cultura,Cra. 7 #55-69,Chapinero,2025-02-01,95000,Adultos,Redes Sociales,2025-01-10 00:00:00
+53,"Stand-Up Comedy con ""Los Rotos""",Comedia,Entretenimiento,Cra. 15 #93-57,Chapinero,2025-03-14,60000,Adultos,Página del teatro,2025-02-15 00:00:00
+54,Torneo de Ajedrez Distrital,Deportivo,Deportivo,"Cll. 63 #59a-06, IDRD",Barrios Unidos,2025-04-12,20000,Todos,IDRD,2025-03-01 00:00:00
+55,Feria Buró,Feria,Entretenimiento,"Cra. 48 #94-99, Parque de la 93",Chapinero,2025-07-18,20000,Todos,Página del evento,2025-06-01 00:00:00
+56,Feria del Hogar,Feria,Entretenimiento,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-09-06,18000,Todos,Página del evento,2025-07-20 00:00:00
+57,Iron Maiden,Concierto,Música,"Cra. 30 #57-60, Estadio El Campín",Teusaquillo,2025-11-24,550000,Adultos,Ticketmaster,2025-05-10 00:00:00
+58,Carlos Vives,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-08-15,480000,Todos,TuBoleta,2025-05-20 00:00:00
+59,Green Day,Concierto,Música,"Cra. 30 #57-60, Estadio El Campín",Teusaquillo,2025-10-11,600000,Jóvenes/Adultos,Ticketmaster,2025-04-10 00:00:00
+60,Fito Paez,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-05-20,390000,Adultos,TuBoleta,2025-02-25 00:00:00
+61,Festival Cordillera,Festival,Música,"Cra. 60 #57-60, Parque Simón Bolívar",Barrios Unidos,2025-09-14,450000,Adultos,Página del evento,2025-06-01 00:00:00
+62,Bogotá Gospel,Festival,Música,"Cra. 60 #57-60, Parque Simón Bolívar",Barrios Unidos,2025-08-16,Gratis,Familiar,Alcaldía de Bogotá,2025-07-05 00:00:00
+63,Exposición de Orquídeas,Exposición de Arte,Arte y Cultura,"Av. Cll 63 #68-95, Jardín Botánico",Engativá,2025-09-20,15000,Todos,Página del Jardín Botánico,2025-08-20 00:00:00
+64,Media Maratón de Bogotá,Deportivo,Deportivo,Plaza de Eventos Parque Simón Bolívar,Teusaquillo,2025-07-27,150000,Adultos,Página del evento,2025-03-01 00:00:00
+65,Taller de Fotografía Urbana,Taller,Académico,Cra. 4 #12-58,La Candelaria,2025-01-18,110000,Jóvenes/Adultos,Redes Sociales,2024-12-15 00:00:00
+66,Noche de San Juan,Cultural,Entretenimiento,"Av. Cll 63 #68-95, Jardín Botánico",Engativá,2025-06-23,20000,Familiar,Página del Jardín Botánico,2025-06-01 00:00:00
+67,Feria de las Colonias,Feria,Gastronomía,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-07-12,17000,Familiar,Página del evento,2025-06-10 00:00:00
+68,Bogoshorts Film Festival,Festival,Cine,Varias salas,Varias,2025-12-04,10000,Jóvenes/Adultos,Página del evento,2025-10-15 00:00:00
+69,Eurocine,Festival,Cine,Varias salas,Varias,2025-04-18,12000,Jóvenes/Adultos,Página del evento,2025-03-10 00:00:00
+70,Feria del Millón,Feria,Arte y Cultura,"Cra. 24 #40-69, Parkway",Teusaquillo,2025-10-03,20000,Adultos,Página del evento,2025-08-15 00:00:00
+71,Desfile de Silleteros (en Bogotá),Cultural,Entretenimiento,Parque Simón Bolívar,Barrios Unidos,2025-08-10,Gratis,Familiar,Alcaldía de Bogotá,2025-07-25 00:00:00
+72,Feria Vassar,Feria,Entretenimiento,"Cra. 55 #72-80, Club El Nogal",Chapinero,2025-12-06,22000,Adultos,Página del evento,2025-11-01 00:00:00
+73,Concierto Radiónica,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-09-07,Gratis,Jóvenes/Adultos,Radiónica,2025-08-01 00:00:00
+74,Salón del Automóvil,Feria,Entretenimiento,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-11-06,30000,Todos,Página del evento,2025-09-01 00:00:00
+75,Día de Velitas en Torre Colpatria,Cultural,Entretenimiento,Cra. 7 #24-89,Santa Fe,2025-12-07,Gratis,Familiar,Alcaldía de Bogotá,2025-11-15 00:00:00
+76,Expoartesanías,Feria,Arte y Cultura,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-12-05,20000,Todos,Página del evento,2025-10-20 00:00:00
+77,Guns N' Roses,Concierto,Música,"Cra. 30 #57-60, Estadio El Campín",Teusaquillo,2025-10-05,700000,Adultos,Ticketmaster,2025-04-20 00:00:00
+78,Coldplay,Concierto,Música,"Cra. 30 #57-60, Estadio El Campín",Teusaquillo,2025-09-17,900000,Todos,Ticketmaster,2025-03-15 00:00:00
+79,Bad Bunny,Concierto,Música,"Cra. 30 #57-60, Estadio El Campín",Teusaquillo,2025-11-29,800000,Jóvenes/Adultos,Ticketmaster,2025-06-01 00:00:00
+80,Harry Styles,Concierto,Música,"Calle 224, Coliseo MedPlus",Usaquén,2025-05-27,750000,Jóvenes,Ticketmaster,2025-02-01 00:00:00
+81,Mercado Campesino de la 72,Mercado,Gastronomía,Cra. 11 #72-1,Chapinero,2025-01-04,Gratis,Todos,Info Local,2025-01-01 00:00:00
+82,Carrera de la Mujer,Deportivo,Deportivo,Parque Metropolitano Simón Bolívar,Teusaquillo,2025-09-21,130000,Mujeres,Página del evento,2025-06-15 00:00:00
+83,Festival Iberoamericano de Teatro,Festival,Teatro,Varias salas,Varias,2025-04-04,120000,Adultos,Página del evento,2025-01-15 00:00:00
+84,Bogotá Fashion Week,Feria,Entretenimiento,"Ac. 26 #38-99, Ágora Bogotá",Teusaquillo,2025-05-22,80000,Adultos,Página del evento,2025-03-20 00:00:00
+85,Show de Magia con Juan Tamariz,Show,Entretenimiento,"Cl. 170 #67-51, Teatro Mayor Julio Mario Santo Domingo",Suba,2025-03-29,150000,Familiar,Página del teatro,2025-02-10 00:00:00
+86,Conferencia TEDxBogotá,Conferencia,Académico,"Cra. 4 #22-61, Teatro Colón",La Candelaria,2025-08-30,200000,Adultos,Página del evento,2025-06-20 00:00:00
+87,Feria de Vivienda,Feria,Negocios,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-02-08,10000,Adultos,Página del evento,2025-01-05 00:00:00
+88,Caminata Ecológica a Quebrada La Vieja,Deportivo,Deportivo,Cra. 7 con Cll 71,Chapinero,2025-01-11,Gratis,Todos,Info Local,2025-01-01 00:00:00
+89,Taller de DJ,Taller,Música,Cra. 15 #82-4,Chapinero,2025-04-19,250000,Jóvenes/Adultos,Redes Sociales,2025-03-15 00:00:00
+90,Festival de la Cerveza Artesanal,Gastronómico,Gastronomía,"Cra. 24 #40-69, Parkway",Teusaquillo,2025-10-18,30000,Adultos,Redes Sociales,2025-09-10 00:00:00
+91,Cata de Café Especial,Gastronómico,Gastronomía,Cra. 9 #70a-33,Chapinero,2025-02-12,70000,Adultos,Redes Sociales,2025-01-20 00:00:00
+92,Tributo a Queen,Concierto,Música,"Cra. 13 #36-24, Royal Center",Chapinero,2025-06-13,120000,Adultos,Entradas Amarillas,2025-05-01 00:00:00
+93,"Opera ""Carmen"" en el Colón",Teatro,Arte y Cultura,"Cra. 4 #22-61, Teatro Colón",La Candelaria,2025-08-01,180000,Adultos,Página del teatro,2025-06-15 00:00:00
+94,Exposición de Leonardo Da Vinci,Exposición de Arte,Arte y Cultura,"Cra. 6 #15-88, Museo del Oro",La Candelaria,2025-07-15,5000,Todos,Página del museo,2025-06-01 00:00:00
+95,Torneo de Voleibol de Playa,Deportivo,Deportivo,Parque Metropolitano Simón Bolívar,Teusaquillo,2025-05-04,Gratis,Todos,IDRD,2025-04-10 00:00:00
+96,Día del Ajiaco Santafereño,Gastronómico,Gastronomía,Plaza de la Perseverancia,Santa Fe,2025-11-26,Gratis,Todos,Alcaldía de Bogotá,2025-11-01 00:00:00
+97,Campeonato Nacional de Baristas,Competencia,Gastronomía,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-09-12,25000,Adultos,Página del evento,2025-08-05 00:00:00
+98,Andina Pack (Feria de empaque),Feria,Negocios,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-11-12,30000,Adultos,Página del evento,2025-09-01 00:00:00
+99,Dua Lipa,Concierto,Música,"Calle 224, Coliseo MedPlus",Usaquén,2025-09-10,880000,Jóvenes/Adultos,Ticketmaster,2025-03-20 00:00:00
+100,The Killers,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-11-07,550000,Adultos,TuBoleta,2025-07-15 00:00:00
+101,Taller de Coctelería Molecular,Taller,Gastronomía,Calle 85 # 12-45,Chapinero,2025-01-30,150000,Adultos,Redes Sociales,2025-01-05 00:00:00
+102,Show de Danza Folclórica,Show,Arte y Cultura,"Calle 10 # 5-32, Teatro La Candelaria",La Candelaria,2025-02-18,40000,Familiar,Página del teatro,2025-01-25 00:00:00
+103,Conferencia de Inteligencia Artificial,Conferencia,Académico,"Ac. 26 #38-99, Ágora Bogotá",Teusaquillo,2025-03-20,600000,Adultos,Página del evento,2025-01-10 00:00:00
+104,Mercado de Productores Orgánicos,Mercado,Gastronomía,Calle 116 # 15-65,Usaquén,2025-04-06,Gratis,Todos,Info Local,2025-03-20 00:00:00
+105,"Obra de Teatro Infantil ""El Gato con Botas""",Teatro,Entretenimiento,"Calle 71 # 10-25, Teatro Nacional",Chapinero,2025-05-10,55000,Familiar,Página del teatro,2025-04-10 00:00:00
+106,Clase de Yoga al Aire Libre,Deportivo,Deportivo,Parque El Virrey,Chapinero,2025-06-01,Gratis,Todos,Redes Sociales,2025-05-15 00:00:00
+107,Recorrido Histórico por La Candelaria,Cultural,Arte y Cultura,Plaza de Bolívar,La Candelaria,2025-07-19,30000,Todos,Info Local,2025-07-01 00:00:00
+108,Festival de Poesía de Bogotá,Festival,Arte y Cultura,"Calle 17 # 7-10, Biblioteca Nacional",Santa Fe,2025-08-08,Gratis,Adultos,Página del evento,2025-07-01 00:00:00
+109,Exposición de Carros Antiguos,Exposición,Entretenimiento,Autopista Norte # 197-01,Usaquén,2025-09-07,20000,Familiar,Página del evento,2025-08-01 00:00:00
+110,Concurso de Disfraces de Halloween,Competencia,Entretenimiento,Centro Comercial Santafé,Suba,2025-10-26,Gratis,Familiar,Redes Sociales,2025-10-01 00:00:00
+111,Feria de Navidad para Emprendedores,Feria,Entretenimiento,"Cra. 48 #94-99, Parque de la 93",Chapinero,2025-11-30,Gratis,Todos,Redes Sociales,2025-11-05 00:00:00
+112,Coro Navideño en Monserrate,Show,Música,Cerro de Monserrate,Santa Fe,2025-12-20,Gratis,Familiar,Página de Monserrate,2025-12-01 00:00:00
+113,Taller de Meditación y Mindfulness,Taller,Bienestar,Calle 127 # 7D-11,Usaquén,2025-02-09,80000,Adultos,Redes Sociales,2025-01-15 00:00:00
+114,Charla sobre Inversión en Criptomonedas,Conferencia,Negocios,"Calle 72 # 10-70, Cámara de Comercio",Chapinero,2025-03-26,100000,Adultos,Página del evento,2025-02-20 00:00:00
+115,Club de Lectura de Ciencia Ficción,Cultural,Arte y Cultura,Calle 53 # 15-39,Teusaquillo,2025-04-16,Gratis,Jóvenes/Adultos,Redes Sociales,2025-04-01 00:00:00
+116,Carrera 10K Verde,Deportivo,Deportivo,Parque Nacional Olaya Herrera,Santa Fe,2025-05-18,90000,Todos,Página del evento,2025-03-10 00:00:00
+117,Taller de Pintura Acuarela,Taller,Arte y Cultura,Calle 81 # 12-44,Chapinero,2025-06-14,130000,Adultos,Redes Sociales,2025-05-20 00:00:00
+118,Semana del Diseño de Bogotá,Festival,Arte y Cultura,Varias galerías,Chapinero,2025-10-22,Gratis,Adultos,Página del evento,2025-09-15 00:00:00
+119,Festival de Food Trucks,Gastronómico,Gastronomía,Parque El Virrey,Chapinero,2025-08-17,Gratis,Todos,Redes Sociales,2025-07-25 00:00:00
+120,Show de Improvisación Teatral,Show,Entretenimiento,"Cra. 24 #37-28, Casa E Borrero",Teusaquillo,2025-09-19,45000,Jóvenes/Adultos,Página del teatro,2025-08-25 00:00:00
+121,Billie Eilish,Concierto,Música,"Cra. 30 #57-60, Estadio El Campín",Teusaquillo,2025-11-14,950000,Jóvenes,Ticketmaster,2025-05-01 00:00:00
+122,Arctic Monkeys,Concierto,Música,"Calle 224, Coliseo MedPlus",Usaquén,2025-10-24,680000,Jóvenes/Adultos,Ticketmaster,2025-06-10 00:00:00
+123,Ricardo Arjona,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-09-27,600000,Adultos,TuBoleta,2025-06-20 00:00:00
+124,Romeo Santos,Concierto,Música,"Cra. 30 #57-60, Estadio El Campín",Teusaquillo,2025-08-29,720000,Adultos,Ticketmaster,2025-04-15 00:00:00
+125,Karol G,Concierto,Música,"Cra. 30 #57-60, Estadio El Campín",Teusaquillo,2025-04-05,980000,Jóvenes/Adultos,Ticketmaster,2024-11-10 00:00:00
+126,Marc Anthony,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-08-01,650000,Adultos,TuBoleta,2025-04-25 00:00:00
+127,J Balvin,Concierto,Música,"Calle 224, Coliseo MedPlus",Usaquén,2025-12-06,580000,Jóvenes/Adultos,Ticketmaster,2025-08-10 00:00:00
+128,Feid (Ferxxo),Concierto,Música,"Cra. 30 #57-60, Estadio El Campín",Teusaquillo,2025-11-22,700000,Jóvenes,Ticketmaster,2025-07-01 00:00:00
+129,Camilo,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-06-20,450000,Familiar,TuBoleta,2025-03-15 00:00:00
+130,Grupo Niche Sinfónico,Concierto,Música,"Cra. 4 #22-61, Teatro Colón",La Candelaria,2025-07-11,250000,Adultos,Página del teatro,2025-05-20 00:00:00
+131,Festival de Teatro Callejero,Festival,Teatro,Plaza de Bolívar y Chorro de Quevedo,La Candelaria,2025-08-24,Gratis,Todos,Alcaldía de Bogotá,2025-08-01 00:00:00
+132,Congreso Nacional de Arquitectura,Conferencia,Académico,"Ac. 26 #38-99, Ágora Bogotá",Teusaquillo,2025-10-16,550000,Adultos,Página del evento,2025-07-10 00:00:00
+133,Feria de Startups y Tecnología,Feria,Negocios,"Cra. 27 #39-52, C.C. Gran Estación",Teusaquillo,2025-06-05,80000,Adultos,Redes Sociales,2025-04-15 00:00:00
+134,Campeonato de Skateboarding,Competencia,Deportivo,Parque Fontanar del Río,Suba,2025-07-20,Gratis,Jóvenes,IDRD,2025-06-20 00:00:00
+135,"Exposición ""Tesoros del Antiguo Egipto""",Exposición de Arte,Arte y Cultura,"Cra. 7 #28-66, Museo Nacional",Santa Fe,2025-09-01,20000,Todos,Página del museo,2025-07-15 00:00:00
+136,Taller de Producción Musical,Taller,Música,Calle 57 # 17-27,Teusaquillo,2025-02-23,300000,Jóvenes/Adultos,Redes Sociales,2025-01-20 00:00:00
+137,Maratón de Cine de Terror,Cine,Entretenimiento,"Cra. 3 #17-35, Cinemateca de Bogotá",Santa Fe,2025-10-25,30000,Adultos,Página de la cinemateca,225-10-01
+138,Feria Gastronómica Vegana,Gastronómico,Gastronomía,Cra. 15 #124-70,Usaquén,2025-05-25,Gratis,Todos,Redes Sociales,2025-05-01 00:00:00
+139,Torneo de eSports (FIFA),Competencia,Entretenimiento,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-08-02,50000,Jóvenes,Página del evento,2025-06-20 00:00:00
+140,"Ballet ""El Lago de los Cisnes""",Show,Arte y Cultura,"Cl. 170 #67-51, Teatro Mayor Julio Mario Santo Domingo",Suba,2025-11-28,220000,Familiar,Página del teatro,2025-10-01 00:00:00
+141,Taller de Barismo Avanzado,Taller,Gastronomía,Calle 51 # 21-33,Teusaquillo,2025-01-26,180000,Adultos,Redes Sociales,2025-01-02 00:00:00
+142,Caminata Fotográfica Nocturna,Cultural,Arte y Cultura,Parque de los Periodistas,Santa Fe,2025-02-28,Gratis,Jóvenes/Adultos,Redes Sociales,2025-02-10 00:00:00
+143,Seminario de Finanzas Personales,Conferencia,Académico,Calle 93 # 13-24,Chapinero,2025-03-18,90000,Adultos,Redes Sociales,2025-02-15 00:00:00
+144,Feria de Bodas y Eventos,Feria,Negocios,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-04-27,20000,Adultos,Página del evento,2025-03-01 00:00:00
+145,Celebración Día de la Danza,Show,Arte y Cultura,Plaza de Bolívar,La Candelaria,2025-04-29,Gratis,Todos,Alcaldía de Bogotá,2025-04-10 00:00:00
+146,Concierto de Aterciopelados,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-09-05,200000,Adultos,TuBoleta,2025-06-15 00:00:00
+147,Festival de Cometas de Villa de Leyva (en Bogotá),Festival,Entretenimiento,Parque Metropolitano El Tunal,Tunjuelito,2025-08-18,Gratis,Familiar,Alcaldía de Bogotá,2025-08-01 00:00:00
+148,Expo-Estudiante (Feria de estudios en el exterior),Feria,Académico,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-10-02,Gratis,Jóvenes,Página del evento,2025-08-20 00:00:00
+149,Tributo a Soda Stereo,Concierto,Música,"Calle 71 # 10-25, Teatro Astor Plaza",Chapinero,2025-11-21,150000,Adultos,TuBoleta,2025-10-05 00:00:00
+150,Show de Misi Producciones,Teatro,Entretenimiento,"Calle 224, Coliseo MedPlus",Usaquén,2025-12-13,180000,Familiar,Página del evento,2025-10-20 00:00:00
+151,Mercado de Antigüedades,Mercado,Entretenimiento,Carrera 7 con Calle 24,Santa Fe,2025-01-26,Gratis,Todos,Info Local,2025-01-15 00:00:00
+152,Taller de Improvisación Teatral,Taller,Teatro,"Cra. 24 #37-28, Casa E Borrero",Teusaquillo,2025-02-11,140000,Adultos,Redes Sociales,2025-01-20 00:00:00
+153,Conferencia sobre Sostenibilidad Ambiental,Conferencia,Académico,"Av. Cll 63 #68-95, Jardín Botánico",Engativá,2025-03-06,Gratis,Adultos,Página del Jardín Botánico,2025-02-15 00:00:00
+154,Feria de Mascotas (Expopet),Feria,Entretenimiento,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-11-19,18000,Familiar,Página del evento,2025-10-01 00:00:00
+155,Clase Maestra de Cocina Colombiana,Taller,Gastronomía,Plaza de la Perseverancia,Santa Fe,2025-05-14,100000,Adultos,Redes Sociales,2025-04-20 00:00:00
+156,Foro de Mujeres Líderes,Conferencia,Negocios,"Calle 78 # 8-51, Club El Nogal",Chapinero,2025-03-08,250000,Adultos,Página del evento,2025-01-30 00:00:00
+157,Festival de la Bici,Festival,Deportivo,Parque Metropolitano Simón Bolívar,Teusaquillo,2025-09-28,Gratis,Todos,Alcaldía de Bogotá,2025-09-01 00:00:00
+158,Concierto de Música Andina,Concierto,Música,Plaza del Chorro de Quevedo,La Candelaria,2025-06-28,Gratis,Todos,Info Local,2025-06-10 00:00:00
+159,"Exposición Fotográfica ""Rostros de Bogotá""",Exposición de Arte,Arte y Cultura,"Cra. 7 #28-66, Museo Nacional",Santa Fe,2025-04-01,5000,Todos,Página del museo,2025-03-10 00:00:00
+160,Feria del Libro Independiente,Feria,Arte y Cultura,"Cra. 19 #37-52, Teusaquillo",Teusaquillo,2025-10-04,Gratis,Jóvenes/Adultos,Redes Sociales,2025-09-15 00:00:00
+161,Semana del Cine Colombiano,Festival,Cine,"Cra. 3 #17-35, Cinemateca de Bogotá",Santa Fe,2025-08-20,Gratis,Jóvenes/Adultos,Página de la cinemateca,2025-08-01 00:00:00
+162,Taller de Robótica para Niños,Taller,Académico,"Cra. 45 #128B-51, Maloka",Fontibón,2025-01-15,75000,Familiar,Página de Maloka,2024-12-15 00:00:00
+163,Concierto de Morat (Segunda Fecha),Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-02-16,350000,Jóvenes/Adultos,TuBoleta,2024-11-15 00:00:00
+164,Taller de Danza Africana,Taller,Arte y Cultura,Calle 45 # 15A-34,Teusaquillo,2025-03-22,60000,Adultos,Redes Sociales,2025-03-01 00:00:00
+165,Campeonato de Breakdance,Competencia,Arte y Cultura,Parque de los Hippies,Chapinero,2025-07-26,Gratis,Jóvenes,IDRD,2025-07-01 00:00:00
+166,Feria de Diseño y Mobiliario,Feria,Negocios,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-05-15,20000,Adultos,Página del evento,2025-04-01 00:00:00
+167,Encuentro de Melómanos y Coleccionistas,Cultural,Música,Cra. 7 con Jiménez,Santa Fe,2025-06-07,Gratis,Adultos,Info Local,2025-05-20 00:00:00
+168,Taller de Huertas Urbanas,Taller,Bienestar,"Av. Cll 63 #68-95, Jardín Botánico",Engativá,2025-04-13,50000,Todos,Página del Jardín Botánico,2025-03-20 00:00:00
+169,Concierto de la Orquesta Batuta,Concierto,Música,"Cl. 170 #67-51, Teatro Mayor Julio Mario Santo Domingo",Suba,2025-09-18,Gratis,Familiar,Página del teatro,2025-08-25 00:00:00
+170,Expoconstrucción y Expodiseño,Feria,Negocios,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-05-28,25000,Adultos,Página del evento,2025-04-01 00:00:00
+171,Festival de Teatro Rosa,Festival,Teatro,Varias salas,Chapinero,2025-06-25,Gratis,Adultos,Página del evento,2025-06-01 00:00:00
+172,Taller de Yoga para Principiantes,Taller,Bienestar,Calle 109 # 17-25,Usaquén,2025-01-12,40000,Adultos,Redes Sociales,2024-12-20 00:00:00
+173,Conferencia de Neurociencia,Conferencia,Académico,"Cra. 1 Este #18A-10, U. de los Andes",La Candelaria,2025-04-09,Gratis,Adultos,Página de la universidad,2025-03-15 00:00:00
+174,Carrera Nocturna 5K,Deportivo,Deportivo,Parque Nacional Olaya Herrera,Santa Fe,2025-10-17,85000,Todos,Página del evento,2025-08-20 00:00:00
+175,Feria de Viajes y Turismo (Anato),Feria,Negocios,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-02-27,20000,Adultos,Página del evento,2025-01-10 00:00:00
+176,Taller de Ilustración Digital,Taller,Arte y Cultura,Calle 77 # 12-45,Chapinero,2025-07-08,200000,Jóvenes/Adultos,Redes Sociales,2025-06-10 00:00:00
+177,Festival de Cine Francés,Festival,Cine,"Avenida Chile # 73-47, Cine Colombia",Chapinero,2025-09-22,15000,Jóvenes/Adultos,Página del evento,2025-08-25 00:00:00
+178,Show de Circo del Sol (Alegria),Show,Entretenimiento,Parque Salitre Mágico,Barrios Unidos,2025-03-19,350000,Familiar,Página del evento,2024-11-01 00:00:00
+179,Celebración de Amor y Amistad,Cultural,Entretenimiento,Centro Comercial Andino,Chapinero,2025-09-20,Gratis,Todos,Redes Sociales,2025-09-01 00:00:00
+180,Concierto de Villancicos,Concierto,Música,Catedral Primada de Colombia,La Candelaria,2025-12-18,Gratis,Familiar,Info Local,2025-12-01 00:00:00
+181,Feria de Salud y Belleza,Feria,Bienestar,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-08-14,15000,Adultos,Página del evento,2025-07-01 00:00:00
+182,Taller de Defensa Personal para Mujeres,Taller,Bienestar,Calle 63 # 47-06,Teusaquillo,2025-03-09,Gratis,Mujeres,Redes Sociales,2025-02-20 00:00:00
+183,Conferencia de Historia de Bogotá,Conferencia,Arte y Cultura,"Cra. 8 #8-91, Archivo de Bogotá",La Candelaria,2025-08-06,Gratis,Adultos,Página del Archivo,2025-07-15 00:00:00
+184,Torneo de Baloncesto 3x3,Competencia,Deportivo,Parque Cayetano Cañizares,Kennedy,2025-05-31,Gratis,Jóvenes,IDRD,2025-05-10 00:00:00
+185,Exposición de Esculturas en Metal,Exposición de Arte,Arte y Cultura,"Av. El Dorado #68c-61, Cámara de Comercio",Teusaquillo,2025-06-18,10000,Adultos,Página de la Cámara,2025-05-25 00:00:00
+186,Taller de Marketing para Emprendedores,Taller,Negocios,Calle 93 # 13-24,Chapinero,2025-08-21,120000,Adultos,Redes Sociales,2025-07-30 00:00:00
+187,Festival de Cortometrajes,Festival,Cine,"Cra. 3 #17-35, Cinemateca de Bogotá",Santa Fe,2025-11-13,Gratis,Jóvenes/Adultos,Página de la cinemateca,2025-10-20 00:00:00
+188,Feria de Agricultura Urbana,Feria,Gastronomía,"Av. Cll 63 #68-95, Jardín Botánico",Engativá,2025-07-27,Gratis,Todos,Página del Jardín Botánico,2025-07-05 00:00:00
+189,Torneo de Videojuegos (League of Legends),Competencia,Entretenimiento,Calle 127 # 15-02,Usaquén,2025-12-14,60000,Jóvenes,Redes Sociales,2025-11-15 00:00:00
+190,Show de Stand-Up de Alejandro Riaño,Comedia,Entretenimiento,"Calle 170 # 67-51, Teatro Mayor Julio Mario Santo Domingo",Suba,2025-10-24,150000,Adultos,Página del teatro,2025-09-15 00:00:00
+191,Taller de Panadería Artesanal,Taller,Gastronomía,Calle 79B # 7-12,Chapinero,2025-01-19,160000,Adultos,Redes Sociales,2024-12-25 00:00:00
+192,Charla de Astronomía para Aficionados,Conferencia,Académico,"Cra. 7 #40-62, Planetario de Bogotá",Santa Fe,2025-02-20,Gratis,Todos,Página del Planetario,2025-02-01 00:00:00
+193,Copa Mundial de Tiro con Arco (Etapa Bogotá),Competencia,Deportivo,"Cll. 63 #59a-06, IDRD",Barrios Unidos,2025-04-10,30000,Todos,Página del evento,2025-02-20 00:00:00
+194,Feria Internacional del Medio Ambiente (FIMA),Feria,Académico,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-06-19,20000,Adultos,Página del evento,2025-05-01 00:00:00
+195,Taller de Teatro para Adultos Mayores,Taller,Teatro,Calle 85 # 11-53,Chapinero,2025-05-08,Gratis,Adultos Mayores,Redes Sociales,2025-04-15 00:00:00
+196,Concierto de la Banda Sinfónica Juvenil,Concierto,Música,"Cra. 4 #22-61, Teatro Colón",La Candelaria,2025-08-22,30000,Familiar,Página del teatro,2025-07-30 00:00:00
+197,"Exposición ""Historia de la Fotografía en Colombia""",Exposición de Arte,Arte y Cultura,"Calle 11 # 4-14, Biblioteca Luis Ángel Arango",La Candelaria,2025-10-01,Gratis,Todos,Página de la biblioteca,2025-09-10 00:00:00
+198,Festival de Tunas,Festival,Música,Plaza del Chorro de Quevedo,La Candelaria,2025-11-15,Gratis,Familiar,Info Local,2025-10-25 00:00:00
+199,Feria de Navidad del Jockey Club,Feria,Entretenimiento,"Cra. 6 #77-62, Jockey Club",Chapinero,2025-12-12,25000,Adultos,Página del evento,2025-11-10 00:00:00
+200,San Silvestre (Carrera Atlética),Deportivo,Deportivo,Av. Carrera 60 y Calle 53,Teusaquillo,2025-12-31,100000,Adultos,Página del evento,2025-10-15 00:00:00
+201,Tributo a The Beatles,Concierto,Música,"Cra. 15 #85-59, The Pub",Chapinero,2025-01-17,70000,Adultos,Página del evento,2024-12-20 00:00:00
+202,Taller de Finanzas para Freelancers,Taller,Negocios,Calle 95 # 11A-18,Chapinero,2025-02-04,130000,Adultos,Redes Sociales,2025-01-15 00:00:00
+203,Feria de Movilidad Sostenible,Feria,Negocios,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-03-14,Gratis,Adultos,Página del evento,2025-02-01 00:00:00
+204,Cata de Cervezas Nacionales,Gastronómico,Gastronomía,"Calle 65 # 13-20, BBC Bodega",Chapinero,2025-04-11,80000,Adultos,Redes Sociales,2025-03-20 00:00:00
+205,Concierto de Doctor Krápula,Concierto,Música,"Cra. 13 #36-24, Royal Center",Chapinero,2025-05-16,150000,Adultos,Entradas Amarillas,2025-03-25 00:00:00
+206,"Obra ""La Casa de Bernarda Alba""",Teatro,Arte y Cultura,"Calle 71 # 10-25, Teatro Nacional",Chapinero,2025-06-12,90000,Adultos,Página del teatro,2025-05-10 00:00:00
+207,Taller de Ilustración Botánica,Taller,Arte y Cultura,"Av. Cll 63 #68-95, Jardín Botánico",Engativá,2025-07-13,110000,Adultos,Página del Jardín Botánico,2025-06-20 00:00:00
+208,Festival de la Lechona,Gastronómico,Gastronomía,Av. Caracas # 37 Sur,Rafael Uribe Uribe,2025-06-29,Gratis,Familiar,Alcaldía de Bogotá,2025-06-10 00:00:00
+209,Concierto de Música Llanera,Concierto,Música,"Cl. 170 #67-51, Teatro Mayor Julio Mario Santo Domingo",Suba,2025-08-16,75000,Familiar,Página del teatro,2025-07-20 00:00:00
+210,Feria del Cuero y Calzado,Feria,Negocios,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-02-05,15000,Adultos,Página del evento,2025-01-01 00:00:00
+211,Taller de Creación de Contenido para Redes,Taller,Negocios,"Calle 72 # 10-70, WeWork",Chapinero,2025-09-24,180000,Adultos,Redes Sociales,2025-08-30 00:00:00
+212,Campeonato Nacional de Patinaje,Competencia,Deportivo,"Cll. 63 #59a-06, Patinódromo El Salitre",Barrios Unidos,2025-10-10,10000,Familiar,Página del evento,2025-09-15 00:00:00
+213,Feria de Antigüedades,Feria,Entretenimiento,Cra. 7 #12b-18,La Candelaria,2025-11-02,Gratis,Todos,Info Local,2025-10-15 00:00:00
+214,"Concierto ""Noche de Boleros""",Concierto,Música,"Cra. 4 #22-61, Teatro Colón",La Candelaria,2025-12-05,110000,Adultos,Página del teatro,2025-11-10 00:00:00
+215,Clase de Cocina Tailandesa,Taller,Gastronomía,Calle 53 # 4-30,Chapinero,2025-01-22,140000,Adultos,Redes Sociales,2025-01-01 00:00:00
+216,Foro de Innovación Educativa,Conferencia,Académico,"Cra. 7 #34-51, Universidad Javeriana",Chapinero,2025-02-26,Gratis,Adultos,Página de la universidad,2025-01-20 00:00:00
+217,Taller de Danza Contemporánea,Taller,Arte y Cultura,"Calle 45 # 28-30, L'Explose Danza",Teusaquillo,2025-03-28,90000,Adultos,Redes Sociales,2025-03-05 00:00:00
+218,Carrera de Obstáculos (Spartan Race),Competencia,Deportivo,Afueras de Bogotá,Afueras (Briceño),2025-04-26,250000,Adultos,Página del evento,2025-01-15 00:00:00
+219,Exposición de Arte Urbano,Exposición de Arte,Arte y Cultura,Avenida El Dorado # 93-20,Fontibón,2025-05-09,Gratis,Jóvenes/Adultos,Redes Sociales,2025-04-20 00:00:00
+220,Festival de la Empanada,Gastronómico,Gastronomía,Parque de los Hippies,Chapinero,2025-06-22,Gratis,Todos,Alcaldía de Bogotá,2025-06-01 00:00:00
+221,Tributo a Metallica Sinfónico,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-07-18,200000,Adultos,TuBoleta,2025-05-25 00:00:00
+222,Conferencia de Ciberseguridad,Conferencia,Negocios,"Ac. 26 #38-99, Ágora Bogotá",Teusaquillo,2025-08-28,450000,Adultos,Página del evento,2025-06-15 00:00:00
+223,"Feria de Diseño ""La Madame""",Feria,Arte y Cultura,Cra. 14 # 85-59,Chapinero,2025-09-06,Gratis,Adultos,Redes Sociales,2025-08-15 00:00:00
+224,Taller de Maquillaje Profesional,Taller,Bienestar,Calle 82 # 12-50,Chapinero,2025-10-23,180000,Adultos,Redes Sociales,2025-09-25 00:00:00
+225,Concierto de Gospel,Concierto,Música,Iglesia de Lourdes,Chapinero,2025-11-01,Gratis,Familiar,Info Local,2025-10-15 00:00:00
+226,Show de Navidad sobre Hielo,Show,Entretenimiento,Centro Comercial Salitre Plaza,Fontibón,2025-12-19,50000,Familiar,Página del evento,2025-11-20 00:00:00
+227,Taller de Storytelling para Marcas,Taller,Negocios,"Calle 72 # 10-70, WeWork",Chapinero,2025-01-29,220000,Adultos,Redes Sociales,2025-01-05 00:00:00
+228,Exposición de Bonsái,Exposición,Arte y Cultura,"Av. Cll 63 #68-95, Jardín Botánico",Engativá,2025-02-15,15000,Todos,Página del Jardín Botánico,2025-01-25 00:00:00
+229,Seminario de Liderazgo,Conferencia,Negocios,"Calle 113 # 7-21, Hotel Four Seasons",Usaquén,2025-03-27,800000,Adultos,Página del evento,2025-02-01 00:00:00
+230,Feria del Mueble y la Madera,Feria,Negocios,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-03-05,15000,Adultos,Página del evento,2025-01-15 00:00:00
+231,Taller de Jardinería para Apartamentos,Taller,Bienestar,Calle 95 # 11A-18,Chapinero,2025-04-20,70000,Adultos,Redes Sociales,2025-04-01 00:00:00
+232,Concierto de Vallenato Leyendas,Concierto,Música,"Calle 224, Coliseo MedPlus",Usaquén,2025-05-17,280000,Adultos,Entradas Amarillas,2025-03-10 00:00:00
+233,"Obra de Teatro ""Edipo Rey""",Teatro,Arte y Cultura,"Cra. 4 #22-61, Teatro Colón",La Candelaria,2025-06-26,100000,Adultos,Página del teatro,2025-05-30 00:00:00
+234,Taller de Inversión en Bolsa,Taller,Negocios,Cra. 11 #93-35,Chapinero,2025-07-24,250000,Adultos,Redes Sociales,2025-07-01 00:00:00
+235,Feria de Videojuegos (Colombia Game Show),Feria,Entretenimiento,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-08-29,30000,Jóvenes,Página del evento,2025-07-01 00:00:00
+236,Tributo a Amy Winehouse,Concierto,Música,"Cra. 15 #85-59, The Pub",Chapinero,2025-09-12,80000,Adultos,Página del evento,2025-08-20 00:00:00
+237,Festival de Comida Callejera,Gastronómico,Gastronomía,Parque de la 93,Chapinero,2025-10-11,Gratis,Todos,Redes Sociales,2025-09-20 00:00:00
+238,Concierto de Halloween para Niños,Concierto,Música,"Cra. 45 #128B-51, Maloka",Fontibón,2025-10-31,40000,Familiar,Página de Maloka,2025-10-10 00:00:00
+239,Taller de Creación de Velas Aromáticas,Taller,Bienestar,Calle 109 # 17-25,Usaquén,2025-11-16,90000,Adultos,Redes Sociales,2025-10-25 00:00:00
+240,Feria del Juguete,Feria,Entretenimiento,"Cra. 27 #39-52, C.C. Gran Estación",Teusaquillo,2025-12-14,Gratis,Familiar,Redes Sociales,2025-11-20 00:00:00
+241,Taller de Primeros Auxilios,Taller,Bienestar,"Cra. 45 # 103-60, Cruz Roja",Usaquén,2025-01-14,60000,Adultos,Página de la Cruz Roja,2024-12-15 00:00:00
+242,Show de Tango y Milonga,Show,Arte y Cultura,Cra. 13 #65-42,Chapinero,2025-02-13,70000,Adultos,Página del evento,2025-01-20 00:00:00
+243,Congreso de Energías Renovables,Conferencia,Académico,"Ac. 26 #38-99, Ágora Bogotá",Teusaquillo,2025-03-25,500000,Adultos,Página del evento,2025-01-15 00:00:00
+244,Feria de Intercambio de Libros,Cultural,Arte y Cultura,Parque Nacional Olaya Herrera,Santa Fe,2025-04-23,Gratis,Todos,Redes Sociales,2025-04-01 00:00:00
+245,Taller de Fotografía de Retrato,Taller,Arte y Cultura,Calle 77 # 12-45,Chapinero,2025-05-24,160000,Jóvenes/Adultos,Redes Sociales,2025-05-01 00:00:00
+246,Concierto de Música Electrónica al Aire Libre,Concierto,Música,Parque Metropolitano El Tunal,Tunjuelito,2025-06-21,Gratis,Jóvenes,Alcaldía de Bogotá,2025-06-01 00:00:00
+247,Taller de Cocina Italiana,Taller,Gastronomía,Calle 69A # 10-24,Chapinero,2025-07-17,150000,Adultos,Redes Sociales,2025-06-25 00:00:00
+248,Feria de Empleo para Jóvenes,Feria,Negocios,Plaza de los Artesanos,Barrios Unidos,2025-08-13,Gratis,Jóvenes,Alcaldía de Bogotá,2025-07-20 00:00:00
+249,Festival de Danza Folclórica,Festival,Arte y Cultura,"Cra. 60 #57-60, Parque Simón Bolívar",Barrios Unidos,2025-09-07,Gratis,Familiar,Alcaldía de Bogotá,2025-08-15 00:00:00
+250,Tributo a Michael Jackson,Concierto,Música,"Calle 71 # 10-25, Teatro Astor Plaza",Chapinero,2025-10-18,160000,Adultos,TuBoleta,2025-09-20 00:00:00
+251,Semana del Arte de Bogotá (ArtBo),Festival,Arte y Cultura,Varias galerías,Varias,2025-10-22,Gratis,Adultos,Página del evento,2025-08-30 00:00:00
+252,Feria Internacional de Seguridad,Feria,Negocios,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-08-20,30000,Adultos,Página del evento,2025-06-15 00:00:00
+253,Concierto de Rock en Español de los 90s,Concierto,Música,"Cra. 13 #36-24, Royal Center",Chapinero,2025-09-26,180000,Adultos,Entradas Amarillas,2025-08-01 00:00:00
+254,Taller de Creación de Apps sin Código,Taller,Académico,"Calle 72 # 10-70, WeWork",Chapinero,2025-10-08,250000,Adultos,Redes Sociales,2025-09-10 00:00:00
+255,Festival del Viento y las Cometas,Festival,Entretenimiento,Parque Metropolitano Simón Bolívar,Teusaquillo,2025-08-17,Gratis,Familiar,Alcaldía de Bogotá,2025-07-25 00:00:00
+256,Obra de Teatro Inmersivo,Teatro,Teatro,Ubicación secreta,Chapinero,2025-11-14,120000,Adultos,Página del evento,2025-10-15 00:00:00
+257,Exposición de Motocicletas de Alto Cilindraje,Exposición,Entretenimiento,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-07-10,20000,Adultos,Página del evento,2025-06-01 00:00:00
+258,Taller de Canto y Técnica Vocal,Taller,Música,Calle 45 # 27-30,Teusaquillo,2025-08-09,150000,Adultos,Redes Sociales,2025-07-15 00:00:00
+259,Congreso Internacional de Medicina,Conferencia,Académico,"Ac. 26 #38-99, Ágora Bogotá",Teusaquillo,2025-09-11,700000,Adultos,Página del evento,2025-06-01 00:00:00
+260,Feria del Libro Usado,Feria,Arte y Cultura,"Pasaje Rivas, Cra 10 con Cll 10",La Candelaria,2025-10-12,Gratis,Todos,Info Local,2025-09-20 00:00:00
+261,Tributo a Coldplay,Concierto,Música,"Calle 71 # 10-25, Teatro Astor Plaza",Chapinero,2025-11-29,170000,Adultos,TuBoleta,2025-10-10 00:00:00
+262,Novena Navideña Musical,Show,Música,Centro Comercial Gran Estación,Teusaquillo,2025-12-16,Gratis,Familiar,Redes Sociales,2025-12-01 00:00:00
+263,Charla sobre Viajes a Asia,Cultural,Entretenimiento,Cra. 11 #93-35,Chapinero,2025-01-23,Gratis,Jóvenes/Adultos,Redes Sociales,2025-01-05 00:00:00
+264,Taller de Escritura de Guiones,Taller,Cine,"Cra. 3 #17-35, Cinemateca de Bogotá",Santa Fe,2025-02-25,180000,Adultos,Página de la cinemateca,2025-02-01 00:00:00
+265,Feria de Artesanías Indígenas,Feria,Arte y Cultura,Plaza de Bolívar,La Candelaria,2025-03-23,Gratis,Todos,Alcaldía de Bogotá,2025-03-01 00:00:00
+266,Concierto de Piano Clásico,Concierto,Música,"Calle 11 # 4-14, Biblioteca Luis Ángel Arango",La Candelaria,2025-04-25,50000,Adultos,Página de la biblioteca,2025-04-01 00:00:00
+267,Taller de Alimentación Saludable,Taller,Bienestar,Calle 116 # 15-65,Usaquén,2025-05-15,80000,Adultos,Redes Sociales,2025-04-20 00:00:00
+268,Carrera de Colores 5K,Deportivo,Deportivo,Parque Metropolitano Simón Bolívar,Teusaquillo,2025-06-08,100000,Todos,Página del evento,2025-04-10 00:00:00
+269,Exposición de Diseño Gráfico,Exposición de Arte,Arte y Cultura,Calle 77 # 12-45,Chapinero,2025-07-09,Gratis,Jóvenes/Adultos,Redes Sociales,2025-06-15 00:00:00
+270,Festival de la Cultura Otaku,Festival,Entretenimiento,"Cra. 45 #128B-51, Maloka",Fontibón,2025-08-10,20000,Jóvenes,Página de Maloka,2025-07-15 00:00:00
+271,Tributo a Héroes del Silencio,Concierto,Música,"Cra. 15 #85-59, The Pub",Chapinero,2025-09-19,90000,Adultos,Página del evento,2025-08-25 00:00:00
+272,Show de Magia e Ilusionismo,Show,Entretenimiento,"Cra. 24 #37-28, Casa E Borrero",Teusaquillo,2025-10-17,60000,Familiar,Página del teatro,2025-09-25 00:00:00
+273,Semana de la Moda de Bogotá,Feria,Entretenimiento,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-11-05,50000,Adultos,Página del evento,2025-09-10 00:00:00
+274,Festival de Coros Navideños,Festival,Música,Parque de la 93,Chapinero,2025-12-13,Gratis,Familiar,Alcaldía de Bogotá,2025-11-20 00:00:00
+275,Taller de Fotografía Analógica,Taller,Arte y Cultura,Calle 53 # 15-39,Teusaquillo,2025-01-21,150000,Adultos,Redes Sociales,2024-12-30 00:00:00
+276,Feria de Bienestar y Vida Sana,Feria,Bienestar,"Cra. 48 #94-99, Parque de la 93",Chapinero,2025-02-16,Gratis,Todos,Redes Sociales,2025-01-25 00:00:00
+277,Conferencia sobre el Futuro del Trabajo,Conferencia,Negocios,"Calle 72 # 10-70, WeWork",Chapinero,2025-03-13,150000,Adultos,Redes Sociales,2025-02-15 00:00:00
+278,Taller de Percusión Latina,Taller,Música,Calle 45 # 15A-34,Teusaquillo,2025-04-12,80000,Adultos,Redes Sociales,2025-03-20 00:00:00
+279,Exposición de Caricatura Política,Exposición de Arte,Arte y Cultura,"Calle 11 # 4-14, Biblioteca Luis Ángel Arango",La Candelaria,2025-05-01,Gratis,Adultos,Página de la biblioteca,2025-04-10 00:00:00
+280,Concierto de Cumbia Digital,Concierto,Música,"Cra. 13 #85-24, Armando Records",Chapinero,2025-06-14,70000,Jóvenes/Adultos,Página del evento,2025-05-20 00:00:00
+281,Taller de Cocina Vegana,Taller,Gastronomía,Calle 53 # 4-30,Chapinero,2025-07-22,130000,Adultos,Redes Sociales,2025-07-01 00:00:00
+282,Feria Internacional de la Industria Musical (BOmm),Feria,Música,"Cra. 60 #22-95, Cámara de Comercio Salitre",Teusaquillo,2025-09-10,Gratis,Adultos,Página del evento,2025-07-15 00:00:00
+283,Tributo a Nirvana,Concierto,Música,"Av. Boyacá #64f-15, Ace Of Spades",Engativá,2025-10-25,100000,Adultos,Página del evento,2025-09-30 00:00:00
+284,Festival de Luces del Jardín Botánico,Festival,Entretenimiento,"Av. Cll 63 #68-95, Jardín Botánico",Engativá,2025-11-27,25000,Familiar,Página del Jardín Botánico,2025-10-30 00:00:00
+285,Ruta de la Navidad (Alumbrados),Cultural,Entretenimiento,Principales parques y vías,Varias,2025-12-01,Gratis,Familiar,Alcaldía de Bogotá,2025-11-15 00:00:00
+286,Charla sobre Blockchain y Web3,Conferencia,Negocios,Calle 95 # 11A-18,Chapinero,2025-02-19,100000,Adultos,Redes Sociales,2025-01-25 00:00:00
+287,Taller de Teatro de Sombras,Taller,Teatro,"Calle 10 # 5-32, Teatro La Candelaria",La Candelaria,2025-03-21,70000,Familiar,Página del teatro,2025-03-01 00:00:00
+288,Concierto de Música Sacra,Concierto,Música,Catedral Primada de Colombia,La Candelaria,2025-04-17,Gratis,Todos,Info Local,2025-04-01 00:00:00
+289,Feria de Adopción de Mascotas,Social,Bienestar,Parque El Virrey,Chapinero,2025-05-11,Gratis,Familiar,Redes Sociales,2025-04-20 00:00:00
+290,Taller de Encuadernación Artesanal,Taller,Arte y Cultura,Cra. 7 #55-69,Chapinero,2025-06-15,110000,Adultos,Redes Sociales,2025-05-25 00:00:00
+291,Exposición de Arte Moderno Colombiano,Exposición de Arte,Arte y Cultura,"Cl. 24 #6-00, MAMBO",Santa Fe,2025-07-16,15000,Todos,Página del museo,2025-06-20 00:00:00
+292,Festival de la Chicha y el Maíz,Gastronómico,Gastronomía,Plaza del Chorro de Quevedo,La Candelaria,2025-08-07,Gratis,Adultos,Info Local,2025-07-15 00:00:00
+293,Tributo a Bob Marley,Concierto,Música,"Cra. 13 #85-24, Armando Records",Chapinero,2025-09-20,80000,Adultos,Página del evento,2025-08-30 00:00:00
+294,"Show de Comedia ""La Culpa es de Llorente""",Comedia,Entretenimiento,"Calle 71 # 10-25, Teatro Astor Plaza",Chapinero,2025-10-30,100000,Adultos,TuBoleta,2025-09-20 00:00:00
+295,Feria de Vinos y Licores,Gastronómico,Gastronomía,"Cra. 48 #94-99, Club El Nogal",Chapinero,2025-11-22,150000,Adultos,Página del evento,2025-10-25 00:00:00
+296,Concierto de Navidad Filarmónico,Concierto,Música,"Dg. 61c #26-36, Movistar Arena",Teusaquillo,2025-12-20,90000,Familiar,TuBoleta,2025-11-15 00:00:00
+297,Mercado de Diseño Independiente,Feria,Entretenimiento,Cra. 14 # 85-59,Chapinero,2025-02-08,Gratis,Todos,Redes Sociales,2025-01-20 00:00:00
+298,Taller de Kokedamas,Taller,Bienestar,"Av. Cll 63 #68-95, Jardín Botánico",Engativá,2025-03-16,80000,Adultos,Página del Jardín Botánico,2025-02-25 00:00:00
+299,Congreso de Psicología,Conferencia,Académico,"Cra. 49 # 26-15, Universidad Nacional",Teusaquillo,2025-04-24,Gratis,Adultos,Página de la universidad,2025-03-20 00:00:00
+300,Feria de Movilidad Eléctrica,Feria,Negocios,"Cra. 37 #24-67, Corferias",Teusaquillo,2025-05-21,Gratis,Adultos,Página del evento,2025-04-10 00:00:00
+301,Taller de Danza Árabe,Taller,Arte y Cultura,Calle 45 # 15A-34,Teusaquillo,2025-06-11,75000,Adultos,Redes Sociales,2025-05-20 00:00:00
+302,Concierto de Música Andina Contemporánea,Concierto,Música,"Calle 10 # 5-32, Teatro La Candelaria",La Candelaria,2025-07-25,50000,Adultos,Página del teatro,2025-07-01 00:00:00
+303,Festival de Cine por los Derechos Humanos,Festival,Cine,"Cra. 3 #17-35, Cinemateca de Bogotá",Santa Fe,2025-08-19,Gratis,Adultos,Página del evento,2025-07-25 00:00:00
+304,Tributo a Red Hot Chili Peppers,Concierto,Música,"Av. Boyacá #64f-15, Ace Of Spades",Engativá,2025-09-27,110000,Adultos,Página del evento,2025-09-01 00:00:00
+305,Feria de Productos Orgánicos,Feria,Gastronomía,"Cra. 48 #94-99, Parque de la 93",Chapinero,2025-10-05,Gratis,Todos,Redes Sociales,2025-09-15 00:00:00
+306,Semana de la Gastronomía Italiana,Gastronómico,Gastronomía,Varios restaurantes,Chapinero,2025-11-18,100000,Adultos,Redes Sociales,2025-11-01 00:00:00
+307,Fiesta de Fin de Año en Andrés Carne de Res,Cultural,Entretenimiento,"Calle 3 #11A-56, Chía",Afueras (Chía),2025-12-31,300000,Adultos,Página del evento,2025-11-20 00:00:00
